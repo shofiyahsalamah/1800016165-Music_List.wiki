@@ -86,7 +86,7 @@ Langkah-Langkah Pengerjaan:
 
 
 
-![image](https://user-images.githubusercontent.com/62321226/88722540-9e808380-d151-11ea-8b16-3a85537fc746.png)
+
 18. setelah itu ketikan di cmd dalam projek tersebut ng serve lalu akan muncul http://localhost:4200/. dan salin alamat tersebut pada browser
 
     ![image](https://user-images.githubusercontent.com/62321226/88720184-a5f25d80-d14e-11ea-8025-52d14077b6ac.png)
@@ -113,16 +113,20 @@ Langkah-Langkah Pengerjaan:
 
 24. lalu untuk mengupdate data maka klik edit, setelah itu simpan, berikut tampilan edit
 
+ ![image](https://user-images.githubusercontent.com/62321226/88722494-86a8ff80-d151-11ea-945e-73f4f6bc5ef7.png)
+
     ![image](https://user-images.githubusercontent.com/62321226/88722469-7c870100-d151-11ea-8693-badfeee041bf.png)
 
 25. berikut tampilan perubahan jika telah mengupdate data
 
-    ![image](https://user-images.githubusercontent.com/62321226/88722494-86a8ff80-d151-11ea-945e-73f4f6bc5ef7.png)
+![image](https://user-images.githubusercontent.com/62321226/88722514-8e68a400-d151-11ea-8acf-89604110fbea.png)
 
+   
 26. untuk mendelete data maka klik hapus
 
-    ![image](https://user-images.githubusercontent.com/62321226/88722514-8e68a400-d151-11ea-8acf-89604110fbea.png)
-
+![image](https://user-images.githubusercontent.com/62321226/88722528-97597580-d151-11ea-95a9-17259a504f29.png)
+    
 27. berikut tampilan setelah data berhasil di delete
 
-![image](https://user-images.githubusercontent.com/62321226/88722528-97597580-d151-11ea-95a9-17259a504f29.png)
+
+![image](https://user-images.githubusercontent.com/62321226/88722540-9e808380-d151-11ea-8b16-3a85537fc746.png)
