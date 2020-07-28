@@ -76,24 +76,53 @@ Langkah-Langkah Pengerjaan:
 
 17. lalu membuat codingan di api.service.ts, untuk mengkoneksian ke rest api
 
+![image](https://user-images.githubusercontent.com/62321226/88722341-45185480-d151-11ea-81fa-b4389ab811b9.png)
+
+
+
+
+
+
+
+
+
+![image](https://user-images.githubusercontent.com/62321226/88722540-9e808380-d151-11ea-8b16-3a85537fc746.png)
 18. setelah itu ketikan di cmd dalam projek tersebut ng serve lalu akan muncul http://localhost:4200/. dan salin alamat tersebut pada browser
 
     ![image](https://user-images.githubusercontent.com/62321226/88720184-a5f25d80-d14e-11ea-8025-52d14077b6ac.png)
 
 19. lalu masuk pada halaman login. berikut tampilan halaman login 
 
+    ![image](https://user-images.githubusercontent.com/62321226/88722358-51041680-d151-11ea-81f8-6f3dee77c93c.png)
+
 20. setelah itu masukan username dan password yang telah dibuat pada codingan
+
+    ![image](https://user-images.githubusercontent.com/62321226/88722380-58c3bb00-d151-11ea-9f72-ea199466d5f1.png)
 
 21. lalu setelah mengklik login maka akan diarahkan pada halaman home.berikut tampilan halaman home
 
+    ![image](https://user-images.githubusercontent.com/62321226/88722397-61b48c80-d151-11ea-8945-ef9516ff4223.png)
+
 22. untuk menambahkan data maka klik tambahkan musik, dan akan muncul seperti berikut
+
+    ![image](https://user-images.githubusercontent.com/62321226/88722415-68db9a80-d151-11ea-9d07-f05d84d137e5.png)
 
 23. setelah menambahkan musik dan disimpan maka refresh terlebih dahulu dan daftar playlist musik pun akan bertambah
 
+   ![image](https://user-images.githubusercontent.com/62321226/88722452-72650280-d151-11ea-9c42-929daef744b4.png)
+
 24. lalu untuk mengupdate data maka klik edit, setelah itu simpan, berikut tampilan edit
+
+    ![image](https://user-images.githubusercontent.com/62321226/88722469-7c870100-d151-11ea-8693-badfeee041bf.png)
 
 25. berikut tampilan perubahan jika telah mengupdate data
 
+    ![image](https://user-images.githubusercontent.com/62321226/88722494-86a8ff80-d151-11ea-945e-73f4f6bc5ef7.png)
+
 26. untuk mendelete data maka klik hapus
 
+    ![image](https://user-images.githubusercontent.com/62321226/88722514-8e68a400-d151-11ea-8acf-89604110fbea.png)
+
 27. berikut tampilan setelah data berhasil di delete
+
+![image](https://user-images.githubusercontent.com/62321226/88722528-97597580-d151-11ea-95a9-17259a504f29.png)
