@@ -13,31 +13,72 @@ Langkah-Langkah Pengerjaan:
 4. lalu masuk sublime untuk memulai mengcoding
 5. membuat codingan pada App.Component.html
 
+![image](https://user-images.githubusercontent.com/62321226/88719521-9cb4c100-d14d-11ea-893f-4f8481d79f29.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 6. membuat Codingan pada login.component.html
+
+  ![image](https://user-images.githubusercontent.com/62321226/88719622-c79f1500-d14d-11ea-9608-f0e49aa6aa8c.png)
 
 7. membuat Codingan pada login.component.ts
 
+   ![image](https://user-images.githubusercontent.com/62321226/88719641-d1287d00-d14d-11ea-85d2-7987cffae83f.png)
+
 8. membuat codingan pada login.component.css
+
+   ![image](https://user-images.githubusercontent.com/62321226/88719676-de456c00-d14d-11ea-8d01-b7020d734213.png)
 
 9. membuat codingan pada tambah.component.html
 
+   ![image](https://user-images.githubusercontent.com/62321226/88719731-f321ff80-d14d-11ea-907d-aa3792a40823.png)
+
 10. membuat codingan pada tambah.component.ts
+   
+![image](https://user-images.githubusercontent.com/62321226/88719781-0208b200-d14e-11ea-89e1-d27859684b15.png)
 
 11. membuat codingan pada hapus.component.html
 
+    ![image](https://user-images.githubusercontent.com/62321226/88719839-177ddc00-d14e-11ea-936e-fb62f2428906.png)
+
 12. membuat codingan pada hapus component.ts
+
+    ![image](https://user-images.githubusercontent.com/62321226/88719880-295f7f00-d14e-11ea-9386-8552b45f7933.png)
 
 13. membuat codingan pada home.component.html
 
+    ![image](https://user-images.githubusercontent.com/62321226/88719914-38463180-d14e-11ea-9861-4d880fd4f50a.png)
+
 14. lalu membuat database di localhost/phpmyadmin. berikut tampilan database, beserta tablenya
+
+    ![image](https://user-images.githubusercontent.com/62321226/88719969-56139680-d14e-11ea-9369-8756008fe11f.png)
+![image](https://user-images.githubusercontent.com/62321226/88720049-74799200-d14e-11ea-97a0-48bd6c287313.png)
 
 15. codingan pada database
 
+    ![image](https://user-images.githubusercontent.com/62321226/88720095-83f8db00-d14e-11ea-91f5-afb6721b0e7f.png)
+
 16. membuat codingan pada Api.php agar nanti bisa tersambung pada database
+
+    ![image](https://user-images.githubusercontent.com/62321226/88720134-92df8d80-d14e-11ea-8e26-93cef3cbaa9a.png)
 
 17. lalu membuat codingan di api.service.ts, untuk mengkoneksian ke rest api
 
 18. setelah itu ketikan di cmd dalam projek tersebut ng serve lalu akan muncul http://localhost:4200/. dan salin alamat tersebut pada browser
+
+    ![image](https://user-images.githubusercontent.com/62321226/88720184-a5f25d80-d14e-11ea-8025-52d14077b6ac.png)
 
 19. lalu masuk pada halaman login. berikut tampilan halaman login 
 
