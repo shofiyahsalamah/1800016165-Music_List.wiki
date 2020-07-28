@@ -105,18 +105,19 @@ Langkah-Langkah Pengerjaan:
 
 22. untuk menambahkan data maka klik tambahkan musik, dan akan muncul seperti berikut
 
-    ![image](https://user-images.githubusercontent.com/62321226/88722415-68db9a80-d151-11ea-9d07-f05d84d137e5.png)
+    ![image](https://user-images.githubusercontent.com/62321226/88722452-72650280-d151-11ea-9c42-929daef744b4.png)
+
 
 23. setelah menambahkan musik dan disimpan maka refresh terlebih dahulu dan daftar playlist musik pun akan bertambah
 
-   ![image](https://user-images.githubusercontent.com/62321226/88722452-72650280-d151-11ea-9c42-929daef744b4.png)
+![image](https://user-images.githubusercontent.com/62321226/88722469-7c870100-d151-11ea-8693-badfeee041bf.png)
 
+  
 24. lalu untuk mengupdate data maka klik edit, setelah itu simpan, berikut tampilan edit
 
  ![image](https://user-images.githubusercontent.com/62321226/88722494-86a8ff80-d151-11ea-945e-73f4f6bc5ef7.png)
 
-    ![image](https://user-images.githubusercontent.com/62321226/88722469-7c870100-d151-11ea-8693-badfeee041bf.png)
-
+    
 25. berikut tampilan perubahan jika telah mengupdate data
 
 ![image](https://user-images.githubusercontent.com/62321226/88722514-8e68a400-d151-11ea-8acf-89604110fbea.png)
