@@ -100,7 +100,7 @@ Langkah-Langkah Pengerjaan:
 
     ![image](https://user-images.githubusercontent.com/62321226/88722494-86a8ff80-d151-11ea-945e-73f4f6bc5ef7.png)
     
-26. berikut tampilan perubahan sebagai contoh akan mengedit pada daftar musik lagu let me down slowly dan diganti menjadi let me down baby, maka secara 
+26. berikut tampilan perubahan sebagai contoh akan mengedit pada daftar musik lagu let me down slowly dan diganti menjadi let me baby, maka secara 
     otomatis akan terupdate sebagai berikut.
 
     ![image](https://user-images.githubusercontent.com/62321226/88722514-8e68a400-d151-11ea-8acf-89604110fbea.png)
